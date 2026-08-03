@@ -74,7 +74,6 @@ meson setup builddir/ \
   -Dvulkan-drivers=swrast \
   -Dgallium-drivers=softpipe,llvmpipe \
   -Dgallium-va=disabled \
-  -Dgallium-vdpau=disabled \
   -Dgallium-rusticl=false \
   -Dgles1=disabled \
   -Dgles2=disabled \
