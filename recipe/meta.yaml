@@ -1,5 +1,5 @@
 {% set name = "mesalib" %}
-{% set version = "25.1.5" %}
+{% set version = "25.3.6" %}
 
 package:
   name: {{ name }}
@@ -7,10 +7,10 @@ package:
 
 source:
   url: https://archive.mesa3d.org/mesa-{{ version }}.tar.xz
-  sha256: 3c4f6b10ff6ee950d0ec6ea733cc6e6d34c569454e3d39a9b276de9115a3b363
+  sha256: 59217efeac3b64e7ced958324b9db7494f1e0741aeb22d780276514cc1b8f206
 
 build:
-  number: 5
+  number: 0
   skip: true  # [win]
   track_features:
     - mesalib
