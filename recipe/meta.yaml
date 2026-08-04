@@ -1,5 +1,5 @@
 {% set name = "mesalib" %}
-{% set version = "25.1.5" %}
+{% set version = "26.1.6" %}
 
 package:
   name: {{ name }}
@@ -7,10 +7,10 @@ package:
 
 source:
   url: https://archive.mesa3d.org/mesa-{{ version }}.tar.xz
-  sha256: 3c4f6b10ff6ee950d0ec6ea733cc6e6d34c569454e3d39a9b276de9115a3b363
+  sha256: 5296b88a0f1e012e2cb9ada150a2bbadf728ca81e5a4fb2ab43c83a4d2158606
 
 build:
-  number: 5
+  number: 0
   skip: true  # [win]
   track_features:
     - mesalib
@@ -78,7 +78,7 @@ test:
     - test -f $PREFIX/lib/libGLX_{{ glvnd_vendor_name }}${SHLIB_EXT}  # [linux]
     - test -f $PREFIX/lib/libEGL_{{ glvnd_vendor_name }}${SHLIB_EXT}  # [linux]
     - test -f $PREFIX/lib/libvulkan_lvp${SHLIB_EXT}                   # [unix]
-    - test -f $PREFIX/lib/gallium-pipe/pipe_swrast${SHLIB_EXT}        # [unix]
+    - test -f $PREFIX/lib/libgallium-{{ version }}${SHLIB_EXT}        # [linux]
     - test -f $PREFIX/share/vulkan/icd.d/lvp_icd.x86_64.json          # [x86_64]
     - test -f $PREFIX/share/vulkan/icd.d/lvp_icd.aarch64.json         # [aarch64]
     - test -f $PREFIX/share/vulkan/icd.d/lvp_icd.ppc64le.json         # [ppc64le]
@@ -100,7 +100,7 @@ test:
     - ./test_egl  # [linux]
 
 about:
-  home: https://www.mesa3d.org
+  home: https://mesa3d.org
   license: MIT
   license_family: MIT
   license_file: docs/license.rst
