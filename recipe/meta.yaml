@@ -78,7 +78,7 @@ test:
     - test -f $PREFIX/lib/libGLX_{{ glvnd_vendor_name }}${SHLIB_EXT}  # [linux]
     - test -f $PREFIX/lib/libEGL_{{ glvnd_vendor_name }}${SHLIB_EXT}  # [linux]
     - test -f $PREFIX/lib/libvulkan_lvp${SHLIB_EXT}                   # [unix]
-    - test -f $PREFIX/lib/gallium-pipe/pipe_swrast${SHLIB_EXT}        # [unix]
+    - test -f $PREFIX/lib/libgallium-{{ version }}${SHLIB_EXT}        # [linux]
     - test -f $PREFIX/share/vulkan/icd.d/lvp_icd.x86_64.json          # [x86_64]
     - test -f $PREFIX/share/vulkan/icd.d/lvp_icd.aarch64.json         # [aarch64]
     - test -f $PREFIX/share/vulkan/icd.d/lvp_icd.ppc64le.json         # [ppc64le]
