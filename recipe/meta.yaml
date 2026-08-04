@@ -100,7 +100,7 @@ test:
     - ./test_egl  # [linux]
 
 about:
-  home: https://www.mesa3d.org
+  home: https://mesa3d.org
   license: MIT
   license_family: MIT
   license_file: docs/license.rst
